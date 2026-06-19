@@ -1,0 +1,35 @@
+{
+  "dataset_revision": "673a610d6d3dd91a547a0d57ae1b56f37ebbf6a1",
+  "task_name": "RuSciBenchGRNTIClusteringP2P",
+  "mteb_version": "2.10.6",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.463727,
+            0.429311,
+            0.445865,
+            0.478192,
+            0.447122,
+            0.463694,
+            0.431609,
+            0.45492,
+            0.437644,
+            0.453616
+          ]
+        },
+        "v_measure": 0.45057,
+        "v_measure_std": 0.01466,
+        "main_score": 0.45057,
+        "hf_subset": "default",
+        "languages": [
+          "rus-Cyrl"
+        ]
+      }
+    ]
+  },
+  "evaluation_time": 22.415677547454834,
+  "kg_co2_emissions": null,
+  "date": null
+}

@@ -1,0 +1,8 @@
+Task,Main_Score,Subset
+AppsRetrieval_default,0.0928,default
+DS1000Retrieval_default,0.3568,default
+FreshStackRetrieval_default,0.2345,default
+HumanEvalRetrieval_default,0.7282,default
+MBPPRetrieval_default,0.6752,default
+WikiSQLRetrieval_default,0.8972,default
+AVERAGE,0.4974,-
